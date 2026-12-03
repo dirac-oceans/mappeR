@@ -1,6 +1,5 @@
 ###########################################################################
-# CLUSTERER FARM
-# here we nuture young clusterers to maturity
+# CLUSTERING METHODS
 # included clustering methods that can be used with mapper
 ###########################################################################
 
