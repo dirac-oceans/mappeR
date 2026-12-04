@@ -73,7 +73,7 @@ create_1D_mapper_object <- function(data,
 
 # Ball Mapper --------------------------------------------------------------
 #
-# a flavor of Mapper all about the balls
+# a flavor of Mapper that covers the data with balls of fixed radius
 
 #' Convert Balls to Clusters
 #'
@@ -181,7 +181,7 @@ create_ball_mapper_object <- function(data, dists, eps) {
 
 # clusterball Mapper ------------------------------------------------------
 #
-# a flavor of Mapper that's just clustering in the balls of ball Mapper
+# a flavor of Mapper that clusters the data within each ball of Ball Mapper.
 
 #' ClusterBall Mapper
 #'

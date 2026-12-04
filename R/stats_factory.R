@@ -22,7 +22,7 @@ subset_dists <- function(patch, dists) {
   }
 }
 
-# goblin clustering mines -------------------------------------------------
+# Clustering -------------------------------------------------
 
 #' Unvarnished Clustering
 #'

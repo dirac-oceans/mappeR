@@ -19,5 +19,10 @@ Useful links:
 \author{
 \strong{Maintainer}: George Clare Kennedy \email{george-clarekennedy@uiowa.edu}
 
+Authors:
+\itemize{
+  \item George Clare Kennedy \email{george-clarekennedy@uiowa.edu}
+}
+
 }
 \keyword{internal}

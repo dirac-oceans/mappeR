@@ -9,9 +9,11 @@ export(create_width_balanced_cover)
 export(eccentricity_filter)
 export(global_hierarchical_clusterer)
 export(local_hierarchical_clusterer)
-importFrom(stats,as.dist)
-importFrom(stats,cophenetic)
-importFrom(stats,cutree)
-importFrom(stats,runif)
-importFrom(stats,sd)
+importFrom(stats,
+  as.dist,
+  cophenetic,
+  cutree,
+  runif,
+  sd
+)
 importFrom(utils,combn)
