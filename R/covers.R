@@ -137,7 +137,7 @@ create_balls <- function(data, dists, eps) {
   return(balls)
 }
 
-#' Urologist Bouncer
+#' Bouncer
 #'
 #' Get a tester function for ball membership
 #'
