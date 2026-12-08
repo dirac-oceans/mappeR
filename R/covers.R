@@ -112,7 +112,7 @@ create_balls <- function(data, dists, eps) {
     stop("epsilon needs to be positive")
   }
 
-  dists = as.matrix(dists) # because I am stupid and usedists isn't working we use a symmetric matrix
+  dists = as.matrix(dists) # because usedists isn't working we use a symmetric matrix
   balls = list() # start with no balls
   marked = rep(FALSE, nrow(data)) # keep track of which points we've covered
   datanames = row.names(data) # actually keep track of the data
